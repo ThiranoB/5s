@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyMh09GEr4YxGXn6F4YILOcw",
+      "authorship_tag": "ABX9TyM6Ird2CTTzDuB03bvepwtL",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -30,134 +30,9 @@
       "cell_type": "code",
       "execution_count": null,
       "metadata": {
-        "colab": {
-          "base_uri": "https://localhost:8080/"
-        },
-        "id": "RXTaGt2-H1eN",
-        "outputId": "721f15ee-30f5-4430-b06b-a7366937540e"
+        "id": "RXTaGt2-H1eN"
       },
-      "outputs": [
-        {
-          "output_type": "stream",
-          "name": "stdout",
-          "text": [
-            "--- Iniciando Mapeamento na URL Raiz: https://agerh.es.gov.br/planos-de-recursos-hidricos ---\n",
-            "Mapeamento concluído. 5 possíveis páginas de bacias encontradas.\n",
-            "\n",
-            "Vasculhando: https://agerh.es.gov.br/pro-bacias-documentos\n",
-            " -> Download OK: plano_acoes_pro-bacias-documentos_1.pdf\n",
-            " -> Download OK: plano_acoes_pro-bacias-documentos_2.pdf\n",
-            " -> Download OK: plano_acoes_pro-bacias-documentos_3.pdf\n",
-            " -> Download OK: plano_acoes_pro-bacias-documentos_4.pdf\n",
-            " -> Download OK: plano_acoes_pro-bacias-documentos_5.pdf\n",
-            "\n",
-            "Vasculhando: https://agerh.es.gov.br/pro-bacias-o-que-e\n",
-            " -> Nenhum Plano de Ações encontrado nesta página.\n",
-            "\n",
-            "Vasculhando: https://agerh.es.gov.br/noticias-probacias\n",
-            " -> Nenhum Plano de Ações encontrado nesta página.\n",
-            "\n",
-            "Vasculhando: https://agerh.es.gov.br/documentos-dos-comites\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_1.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_2.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_3.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_4.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_5.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_6.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_7.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_8.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_9.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_10.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_11.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_12.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_13.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_14.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_15.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_16.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_17.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_18.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_19.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_20.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_21.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_22.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_23.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_24.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_25.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_26.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_27.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_28.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_29.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_30.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_31.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_32.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_33.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_34.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_35.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_36.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_37.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_38.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_39.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_40.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_41.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_42.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_43.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_44.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_45.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_46.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_47.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_48.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_49.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_50.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_51.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_52.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_53.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_54.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_55.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_56.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_57.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_58.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_59.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_60.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_61.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_62.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_63.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_64.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_65.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_66.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_67.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_68.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_69.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_70.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_71.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_72.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_73.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_74.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_75.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_76.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_77.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_78.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_79.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_80.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_81.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_82.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_83.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_84.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_85.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_86.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_87.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_88.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_89.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_90.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_91.pdf\n",
-            " -> Download OK: plano_acoes_documentos-dos-comites_92.pdf\n",
-            "\n",
-            "Vasculhando: https://agerh.es.gov.br/pro-bacias-acoes\n",
-            " -> Nenhum Plano de Ações encontrado nesta página.\n",
-            "\n",
-            "Crawler finalizado! Log salvo em 'log_crawler_bacias.csv'\n"
-          ]
-        }
-      ],
+      "outputs": [],
       "source": [
         "import os\n",
         "import requests\n",
@@ -177,7 +52,7 @@
         "    if not texto: return \"\"\n",
         "    return unicodedata.normalize('NFKD', str(texto)).encode('ASCII', 'ignore').decode('utf-8').lower()\n",
         "\n",
-        "# 2. NÍVEL 1: Descobrir as subpáginas de cada bacia\n",
+        "# 2. Descobrir as subpáginas de cada bacia\n",
         "def mapear_subpaginas_de_bacias(url_raiz):\n",
         "    print(f\"--- Iniciando Mapeamento na URL Raiz: {url_raiz} ---\")\n",
         "    headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}\n",
@@ -206,7 +81,7 @@
         "    print(f\"Mapeamento concluído. {len(links_bacias)} possíveis páginas de bacias encontradas.\")\n",
         "    return list(links_bacias)\n",
         "\n",
-        "# 3. NÍVEL 2: Entrar na página mapeada e baixar os PDFs\n",
+        "# 3. Entrar na página mapeada e baixar os PDFs\n",
         "def extrair_documentos_da_pagina(url_bacia):\n",
         "    print(f\"\\nVasculhando: {url_bacia}\")\n",
         "    headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}\n",
@@ -291,59 +166,10 @@
         "!pip install google-generativeai PyPDF2 pandas"
       ],
       "metadata": {
-        "colab": {
-          "base_uri": "https://localhost:8080/"
-        },
-        "id": "cvrwuE9ZYC5l",
-        "outputId": "04b648a8-27ea-4687-a267-00648d83575b"
+        "id": "cvrwuE9ZYC5l"
       },
       "execution_count": null,
-      "outputs": [
-        {
-          "output_type": "stream",
-          "name": "stdout",
-          "text": [
-            "Requirement already satisfied: google-generativeai in /usr/local/lib/python3.12/dist-packages (0.8.6)\n",
-            "Requirement already satisfied: PyPDF2 in /usr/local/lib/python3.12/dist-packages (3.0.1)\n",
-            "Requirement already satisfied: pandas in /usr/local/lib/python3.12/dist-packages (2.2.2)\n",
-            "Requirement already satisfied: google-ai-generativelanguage==0.6.15 in /usr/local/lib/python3.12/dist-packages (from google-generativeai) (0.6.15)\n",
-            "Requirement already satisfied: google-api-core in /usr/local/lib/python3.12/dist-packages (from google-generativeai) (2.30.3)\n",
-            "Requirement already satisfied: google-api-python-client in /usr/local/lib/python3.12/dist-packages (from google-generativeai) (2.197.0)\n",
-            "Requirement already satisfied: google-auth>=2.15.0 in /usr/local/lib/python3.12/dist-packages (from google-generativeai) (2.49.0)\n",
-            "Requirement already satisfied: protobuf in /usr/local/lib/python3.12/dist-packages (from google-generativeai) (5.29.6)\n",
-            "Requirement already satisfied: pydantic in /usr/local/lib/python3.12/dist-packages (from google-generativeai) (2.13.4)\n",
-            "Requirement already satisfied: tqdm in /usr/local/lib/python3.12/dist-packages (from google-generativeai) (4.67.3)\n",
-            "Requirement already satisfied: typing-extensions in /usr/local/lib/python3.12/dist-packages (from google-generativeai) (4.15.0)\n",
-            "Requirement already satisfied: proto-plus<2.0.0dev,>=1.22.3 in /usr/local/lib/python3.12/dist-packages (from google-ai-generativelanguage==0.6.15->google-generativeai) (1.28.0)\n",
-            "Requirement already satisfied: numpy>=1.26.0 in /usr/local/lib/python3.12/dist-packages (from pandas) (2.0.2)\n",
-            "Requirement already satisfied: python-dateutil>=2.8.2 in /usr/local/lib/python3.12/dist-packages (from pandas) (2.9.0.post0)\n",
-            "Requirement already satisfied: pytz>=2020.1 in /usr/local/lib/python3.12/dist-packages (from pandas) (2025.2)\n",
-            "Requirement already satisfied: tzdata>=2022.7 in /usr/local/lib/python3.12/dist-packages (from pandas) (2026.2)\n",
-            "Requirement already satisfied: googleapis-common-protos<2.0.0,>=1.63.2 in /usr/local/lib/python3.12/dist-packages (from google-api-core->google-generativeai) (1.75.0)\n",
-            "Requirement already satisfied: requests<3.0.0,>=2.20.0 in /usr/local/lib/python3.12/dist-packages (from google-api-core->google-generativeai) (2.32.4)\n",
-            "Requirement already satisfied: pyasn1-modules>=0.2.1 in /usr/local/lib/python3.12/dist-packages (from google-auth>=2.15.0->google-generativeai) (0.4.2)\n",
-            "Requirement already satisfied: cryptography>=38.0.3 in /usr/local/lib/python3.12/dist-packages (from google-auth>=2.15.0->google-generativeai) (49.0.0)\n",
-            "Requirement already satisfied: rsa<5,>=3.1.4 in /usr/local/lib/python3.12/dist-packages (from google-auth>=2.15.0->google-generativeai) (4.9.1)\n",
-            "Requirement already satisfied: six>=1.5 in /usr/local/lib/python3.12/dist-packages (from python-dateutil>=2.8.2->pandas) (1.17.0)\n",
-            "Requirement already satisfied: httplib2<1.0.0,>=0.19.0 in /usr/local/lib/python3.12/dist-packages (from google-api-python-client->google-generativeai) (0.31.2)\n",
-            "Requirement already satisfied: google-auth-httplib2<1.0.0,>=0.2.0 in /usr/local/lib/python3.12/dist-packages (from google-api-python-client->google-generativeai) (0.4.0)\n",
-            "Requirement already satisfied: uritemplate<5,>=3.0.1 in /usr/local/lib/python3.12/dist-packages (from google-api-python-client->google-generativeai) (4.2.0)\n",
-            "Requirement already satisfied: annotated-types>=0.6.0 in /usr/local/lib/python3.12/dist-packages (from pydantic->google-generativeai) (0.7.0)\n",
-            "Requirement already satisfied: pydantic-core==2.46.4 in /usr/local/lib/python3.12/dist-packages (from pydantic->google-generativeai) (2.46.4)\n",
-            "Requirement already satisfied: typing-inspection>=0.4.2 in /usr/local/lib/python3.12/dist-packages (from pydantic->google-generativeai) (0.4.2)\n",
-            "Requirement already satisfied: cffi>=2.0.0 in /usr/local/lib/python3.12/dist-packages (from cryptography>=38.0.3->google-auth>=2.15.0->google-generativeai) (2.0.0)\n",
-            "Requirement already satisfied: grpcio<2.0.0,>=1.33.2 in /usr/local/lib/python3.12/dist-packages (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.10.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,!=2.8.*,!=2.9.*,<3.0.0dev,>=1.34.1->google-ai-generativelanguage==0.6.15->google-generativeai) (1.81.1)\n",
-            "Requirement already satisfied: grpcio-status<2.0.0,>=1.33.2 in /usr/local/lib/python3.12/dist-packages (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.10.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,!=2.8.*,!=2.9.*,<3.0.0dev,>=1.34.1->google-ai-generativelanguage==0.6.15->google-generativeai) (1.71.2)\n",
-            "Requirement already satisfied: pyparsing<4,>=3.1 in /usr/local/lib/python3.12/dist-packages (from httplib2<1.0.0,>=0.19.0->google-api-python-client->google-generativeai) (3.3.2)\n",
-            "Requirement already satisfied: pyasn1<0.7.0,>=0.6.1 in /usr/local/lib/python3.12/dist-packages (from pyasn1-modules>=0.2.1->google-auth>=2.15.0->google-generativeai) (0.6.3)\n",
-            "Requirement already satisfied: charset_normalizer<4,>=2 in /usr/local/lib/python3.12/dist-packages (from requests<3.0.0,>=2.20.0->google-api-core->google-generativeai) (3.4.7)\n",
-            "Requirement already satisfied: idna<4,>=2.5 in /usr/local/lib/python3.12/dist-packages (from requests<3.0.0,>=2.20.0->google-api-core->google-generativeai) (3.18)\n",
-            "Requirement already satisfied: urllib3<3,>=1.21.1 in /usr/local/lib/python3.12/dist-packages (from requests<3.0.0,>=2.20.0->google-api-core->google-generativeai) (2.5.0)\n",
-            "Requirement already satisfied: certifi>=2017.4.17 in /usr/local/lib/python3.12/dist-packages (from requests<3.0.0,>=2.20.0->google-api-core->google-generativeai) (2026.6.17)\n",
-            "Requirement already satisfied: pycparser in /usr/local/lib/python3.12/dist-packages (from cffi>=2.0.0->cryptography>=38.0.3->google-auth>=2.15.0->google-generativeai) (3.0)\n"
-          ]
-        }
-      ]
+      "outputs": []
     },
     {
       "cell_type": "code",
@@ -434,100 +260,10 @@
         "    rodar_extracao_final()"
       ],
       "metadata": {
-        "colab": {
-          "base_uri": "https://localhost:8080/",
-          "height": 1000
-        },
-        "id": "C0CE3eI4XOjW",
-        "outputId": "5ab18a72-edb0-46b6-b59f-abadcca236f7"
+        "id": "C0CE3eI4XOjW"
       },
       "execution_count": null,
-      "outputs": [
-        {
-          "output_type": "stream",
-          "name": "stderr",
-          "text": [
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 632.43ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 582.92ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 481.03ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 455.87ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 608.11ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 455.79ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 581.79ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 1239.91ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 1165.84ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 608.12ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 557.36ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 429.98ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 582.72ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 430.54ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 608.75ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 636.10ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 458.46ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 556.55ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 430.49ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 455.65ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 430.48ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 581.99ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 430.69ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 506.22ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 531.90ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 455.63ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 583.11ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 431.05ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 430.14ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 582.42ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 455.67ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 430.07ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 1111.94ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 455.34ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 430.21ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 606.84ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 430.31ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 455.80ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 480.86ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 430.48ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 430.32ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 506.50ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 482.99ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 432.11ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 1365.11ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 1087.50ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 456.08ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 482.78ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 485.57ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 560.25ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 407.31ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 1314.37ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 582.06ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 506.55ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 607.25ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 582.09ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 480.67ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 455.45ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 610.15ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 582.20ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 506.44ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 634.45ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 430.29ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 481.16ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 506.07ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 556.55ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 1392.97ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 456.22ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 583.43ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 480.40ms\n",
-            "WARNING:tornado.access:429 POST /v1beta/models/gemini-2.5-pro:generateContent?%24alt=json%3Benum-encoding%3Dint (::1) 1062.13ms\n"
-          ]
-        },
-        {
-          "output_type": "stream",
-          "name": "stdout",
-          "text": [
-            "Sucesso! Arquivo 'Base_Progestao_Estruturada.xlsx' criado.\n"
-          ]
-        }
-      ]
+      "outputs": []
     },
     {
       "cell_type": "code",
@@ -537,7 +273,7 @@
         "\n",
         "print(\"Compactando os PDFs, isso pode levar um minutinho...\")\n",
         "\n",
-        "# Pega a pasta inteira com os 92 PDFs e transforma em um arquivo .zip\n",
+        "# Pega a pasta inteira e transforma em um arquivo .zip\n",
         "shutil.make_archive(\"Todos_os_Planos_de_Bacias\", 'zip', \"extracao_automatica_bacias\")\n",
         "\n",
         "print(\"Compactação concluída! Iniciando o download para o seu computador...\")\n",
@@ -546,88 +282,10 @@
         "files.download(\"Todos_os_Planos_de_Bacias.zip\")"
       ],
       "metadata": {
-        "colab": {
-          "base_uri": "https://localhost:8080/",
-          "height": 52
-        },
-        "id": "-P-GfHhFb9cf",
-        "outputId": "8d94ec58-4d73-4501-9500-de52e78c9684"
+        "id": "-P-GfHhFb9cf"
       },
       "execution_count": null,
-      "outputs": [
-        {
-          "output_type": "stream",
-          "name": "stdout",
-          "text": [
-            "Compactando os PDFs, isso pode levar um minutinho...\n",
-            "Compactação concluída! Iniciando o download para o seu computador...\n"
-          ]
-        },
-        {
-          "output_type": "display_data",
-          "data": {
-            "text/plain": [
-              "<IPython.core.display.Javascript object>"
-            ],
-            "application/javascript": [
-              "\n",
-              "    async function download(id, filename, size) {\n",
-              "      if (!google.colab.kernel.accessAllowed) {\n",
-              "        return;\n",
-              "      }\n",
-              "      const div = document.createElement('div');\n",
-              "      const label = document.createElement('label');\n",
-              "      label.textContent = `Downloading \"${filename}\": `;\n",
-              "      div.appendChild(label);\n",
-              "      const progress = document.createElement('progress');\n",
-              "      progress.max = size;\n",
-              "      div.appendChild(progress);\n",
-              "      document.body.appendChild(div);\n",
-              "\n",
-              "      const buffers = [];\n",
-              "      let downloaded = 0;\n",
-              "\n",
-              "      const channel = await google.colab.kernel.comms.open(id);\n",
-              "      // Send a message to notify the kernel that we're ready.\n",
-              "      channel.send({})\n",
-              "\n",
-              "      for await (const message of channel.messages) {\n",
-              "        // Send a message to notify the kernel that we're ready.\n",
-              "        channel.send({})\n",
-              "        if (message.buffers) {\n",
-              "          for (const buffer of message.buffers) {\n",
-              "            buffers.push(buffer);\n",
-              "            downloaded += buffer.byteLength;\n",
-              "            progress.value = downloaded;\n",
-              "          }\n",
-              "        }\n",
-              "      }\n",
-              "      const blob = new Blob(buffers, {type: 'application/binary'});\n",
-              "      const a = document.createElement('a');\n",
-              "      a.href = window.URL.createObjectURL(blob);\n",
-              "      a.download = filename;\n",
-              "      div.appendChild(a);\n",
-              "      a.click();\n",
-              "      div.remove();\n",
-              "    }\n",
-              "  "
-            ]
-          },
-          "metadata": {}
-        },
-        {
-          "output_type": "display_data",
-          "data": {
-            "text/plain": [
-              "<IPython.core.display.Javascript object>"
-            ],
-            "application/javascript": [
-              "download(\"download_1b43dabf-8048-47ee-a0c1-94b4dcaeec7f\", \"Todos_os_Planos_de_Bacias.zip\", 803015775)"
-            ]
-          },
-          "metadata": {}
-        }
-      ]
+      "outputs": []
     }
   ]
 }
